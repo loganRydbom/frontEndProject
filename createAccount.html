@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="ELT 5 Extention/style.css">
+        <link rel="icon" href="assets/application.png">
+        <title>Create Account</title>
+    </head>
+    <body>
+        <h1>Create Account</h1>
+        <br>
+        <center>
+        <div class="accounts">
+        <label>Please add a picture of your house:</label>
+        <input type="file" accept=".png, .jpg, .jpeg" id="fileChooser" required><br>
+        <label>Desired Username:</label><br>
+        <input type="text" placeholder="Username" maxlength="10" minlength="5" required id="createUsername"><br>
+        <label>Password:</label><br>
+        <input type="password" placeholder="Password" maxlength="10" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" required id="createPassword"><br>
+        <input type="password" placeholder="Re-enter Password" maxlength="10" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" required id="passwordVerify"><br>
+        <input type="button" onclick="createAccount()" id="submitButton" value="Create Account">
+        </div>
+        </center>
+        <script src="ELT 6 Extention/script.js"></script>
+    </body>
+</html>
