@@ -1,0 +1,84 @@
+body {
+    background-color: gray;
+    text-align: center;
+}
+
+img {
+    height:280px;
+    width:280px;
+    border: 10px solid rgb(125, 0, 0);
+}
+
+th, td {
+    border: 5px solid darkred;
+    background-color: rgb(255, 154, 154);
+}
+
+h1 {
+    color: rgb(103, 19, 12);
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Classes*/
+.button {
+    background-color: #ff9393;
+}
+
+input:invalid {
+    background-color: rgb(255, 176, 176);
+    color: rgb(121, 0, 0);
+}
+
+input:valid {
+    background-color: palegreen;
+}
+
+.accounts {
+    width: 75%;
+    height: 75%;
+    border: dashed 5px black;
+}
+/*Ids*/
+
+/* Automation Page */
+#table {
+    border: 5px solid darkred;
+    border-collapse: collapse;
+}
+
+#disclaimer {
+    font-size: 10px;
+}
+
+/* Login Page */
+
+#passwordField {
+    color: rgb(103, 19, 12);
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#usernameField {
+    color: rgb(46, 46, 46);
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Create Account Page */
+
+#submitButton {
+    background-color: lightcoral;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#fileChooser {
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
