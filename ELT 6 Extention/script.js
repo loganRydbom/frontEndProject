@@ -44,7 +44,7 @@ async function createAccount() {
         let salt = randomHexSalt();
         localStorage.setItem("salt", salt);
         localStorage.setItem("password", await hashPassword(password.value, salt))
-        location.replace("../index.html")
+        location.replace("index.html")
     } else {
         alert("Your username or Password is not valid. Please try again.")
         password.value = '';
@@ -117,3 +117,4 @@ function updateTable() {
     output1.innerHTML = localStorage.getItem("output");
 
 }
+
