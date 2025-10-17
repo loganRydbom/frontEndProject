@@ -68,7 +68,7 @@ async function login() {
         alert("Your password is incorrect");
     } else {
         // If both match, go to page automation.html
-        location.replace("../automation.html")
+        location.replace("automation.html")
     }
 }
 
@@ -115,4 +115,5 @@ function updateTable() {
     output3.innerHTML = output2.innerHTML;
     output2.innerHTML = output1.innerHTML;
     output1.innerHTML = localStorage.getItem("output");
+
 }
